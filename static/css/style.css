@@ -1,0 +1,308 @@
+/* static/css/style.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #f5f7fb;
+    color: #111827;
+}
+
+/* Layout */
+
+.layout {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 240px;
+    background: white;
+    border-right: 1px solid #e5e7eb;
+    padding: 28px 20px;
+    position: fixed;
+    height: 100vh;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 42px;
+}
+
+.brand-icon {
+    width: 42px;
+    height: 42px;
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.brand h4 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.brand span {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #4b5563;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.menu a:hover,
+.menu a.active {
+    background: #eff6ff;
+    color: #2563eb;
+}
+
+/* Main */
+
+.main-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+    padding: 32px;
+}
+
+/* Header */
+
+.top-header {
+    background: white;
+    border: 1px solid #e5e7eb;
+    padding: 28px 32px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+}
+
+.top-header h2 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.top-header p {
+    margin-top: 8px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.date-box {
+    margin-top: 16px;
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Stats */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.stat-card span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.stat-card strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 30px;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* Content Card */
+
+.content-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 28px;
+    margin-bottom: 24px;
+}
+
+.card-title-area h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.card-title-area p {
+    margin-top: 8px;
+    margin-bottom: 24px;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Form */
+
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.form-control {
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    padding: 12px 14px;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+    box-shadow: none;
+}
+
+/* Buttons */
+
+.btn {
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-weight: 600;
+    border: none;
+}
+
+.btn-primary {
+    background: #2563eb;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+.btn-success {
+    background: #059669;
+}
+
+.btn-success:hover {
+    background: #047857;
+}
+
+/* Table */
+
+.table-responsive {
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    background: #f9fafb;
+    color: #374151;
+    font-size: 13px;
+    font-weight: 700;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 14px;
+}
+
+.table tbody td {
+    padding: 14px;
+    font-size: 14px;
+    vertical-align: middle;
+    border-color: #f3f4f6;
+}
+
+.table-hover tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* Messages */
+
+.message-area {
+    margin-top: 14px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.message-success {
+    color: #059669;
+}
+
+.message-error {
+    color: #dc2626;
+}
+
+/* Grade Badge */
+
+.badge-grade {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 999px;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+
+    .layout {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+}
